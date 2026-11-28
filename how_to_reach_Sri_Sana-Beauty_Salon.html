@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How to reach Sri Sana Beauty &amp; Salon – Little India, Singapore</title>
+<style>
+:root{--bg:#faf7fc;--card:#fff;--text:#2a1f33;--muted:#6f6479;--line:#e6dcef;--accent:#6b2fa0;--gold:#c9a227;--grid:#eee6f5;--land:#f3ecf8;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17111d;--card:#211a2a;--text:#f1eaf7;--muted:#aa9db6;--line:#382d46;--accent:#b98af0;--gold:#e0c24f;--grid:#2c2337;--land:#1d1626}}
+:root[data-theme="dark"]{--bg:#17111d;--card:#211a2a;--text:#f1eaf7;--muted:#aa9db6;--line:#382d46;--accent:#b98af0;--gold:#e0c24f;--grid:#2c2337;--land:#1d1626}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5}
+.wrap{max-width:860px;margin:0 auto;padding:20px 16px 40px}
+header h1{font-size:1.6rem;margin:0 0 4px;color:var(--accent)}
+header p{margin:0;color:var(--muted)}
+.addr{margin:14px 0;padding:12px 14px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;font-size:.95rem}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:4px 0 12px}
+@media (min-width:640px){.tabs{grid-template-columns:repeat(4,1fr)}}
+.tab{min-height:48px;border:1px solid var(--line);background:var(--card);color:var(--text);padding:10px 8px;border-radius:12px;font:inherit;font-size:.95rem;font-weight:600;line-height:1.2;text-align:center;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.tab:active{transform:scale(.97)}
+.tab[aria-selected="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.map{background:var(--land);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+svg{display:block;width:100%;height:auto}
+.gl{stroke:var(--grid);stroke-width:10;stroke-linecap:round}
+.lbl{font-size:12px;fill:var(--text);font-weight:600}
+.sub{font-size:10px;fill:var(--muted)}
+.pulse{animation:pulse 1.8s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%{transform:scale(.6);opacity:.8}100%{transform:scale(2.6);opacity:0}}
+.meta{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:.9rem}
+.chip b{color:var(--accent)}
+ol{list-style:none;margin:0;padding:0}
+.step{display:flex;gap:12px;padding:10px 12px;margin-bottom:8px;background:var(--card);border:1px solid var(--line);border-radius:10px;opacity:.35;transform:translateY(6px);transition:all .45s}
+.step.on{opacity:1;transform:none;border-color:var(--accent)}
+.n{flex:0 0 26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;font-size:.8rem;display:grid;place-items:center;font-weight:700}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.btn{display:inline-block;text-decoration:none;padding:11px 16px;border-radius:10px;font-weight:600;font-size:.92rem;background:var(--accent);color:#fff}
+.btn.alt{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+.note{color:var(--muted);font-size:.8rem;margin-top:14px}
+@media (prefers-reduced-motion:reduce){.pulse{animation:none}.step{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>How to reach Sri Sana Beauty &amp; Salon</h1>
+<p>Choose where you’re starting from and watch the route.</p>
+</header>
+<div class="addr"><b>26 Clive Street, #02-014, Singapore 209781</b> (2nd floor) · Open daily 10 AM – 9 PM</div>
+
+<div class="tabs" role="tablist" id="tabs"></div>
+
+<div class="map">
+<svg viewBox="0 0 700 400" role="img" aria-label="Schematic route map">
+<g id="grid"></g>
+<path id="route" fill="none" stroke="var(--accent)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+<circle class="pulse" cx="339" cy="183" r="10" fill="var(--gold)"/>
+<circle cx="339" cy="183" r="9" fill="var(--gold)" stroke="#fff" stroke-width="3"/>
+<text class="lbl" x="352" y="178">Sri Sana</text>
+<text class="sub" x="352" y="192">26 Clive St</text>
+<g id="pins"></g>
+<circle id="dot" r="7" fill="#fff" stroke="var(--accent)" stroke-width="4" cx="-20" cy="-20"/>
+</svg>
+</div>
+<p class="note" style="margin-top:6px">Schematic map, not to scale. Use the Google Maps button for live turn-by-turn directions.</p>
+
+<div class="meta" id="meta"></div>
+<ol id="steps"></ol>
+
+<div class="btns">
+<a class="btn" id="dir" target="_blank" rel="noopener">Walking directions in Google Maps</a>
+<a class="btn alt" href="https://maps.app.goo.gl/UQDrCmzx4DmNzckf9" target="_blank" rel="noopener">View salon on Google Maps</a>
+<a class="btn alt" href="https://wa.me/6598706393" target="_blank" rel="noopener">WhatsApp to book</a>
+</div>
+</div>
+
+<script>
+var DEST="26 Clive Street, Singapore 209781";
+var O=[
+{id:"tekka",name:"Tekka Place",sub:"2 Serangoon Rd",x:239,y:107,time:"≈ 5–6 min walk",dist:"≈ 450 m",from:"Tekka Place, 2 Serangoon Rd, Singapore 218227",
+ d:"M239,107 L239,142 L339,142 L339,183",
+ steps:["Start at Tekka Place (2 Serangoon Rd), at the Tekka Centre end of Little India.","Head south-east into the Little India side streets, away from the Serangoon Road traffic.","Keep going until you reach Clive Street – a short walk, no main road crossings are needed beyond the usual side-street ones.","Find number 26 Clive Street, take the lift or stairs to level 2 and look for unit #02-014."]},
+{id:"li",name:"Little India MRT",sub:"NE7 · DT12",x:92,y:87,time:"≈ 7–8 min walk",dist:"≈ 550 m",from:"Little India MRT Station, Singapore",
+ d:"M92,87 L165,87 L165,165 L339,165 L339,183",
+ steps:["Exit Little India MRT and walk towards Serangoon Road / Tekka side.","Continue south-east through the Little India lanes, past the shophouses and shops.","Turn into Clive Street when you reach it.","Find 26 Clive Street, go up to level 2 and look for unit #02-014."]},
+{id:"rochor",name:"Rochor MRT",sub:"DT13",x:347,y:304,time:"≈ 3–4 min walk",dist:"≈ 250 m",from:"Rochor MRT Station, Singapore",
+ d:"M347,304 L347,248 L339,248 L339,183",
+ steps:["Exit Rochor MRT and head north into the Little India area.","Walk straight up – this is the shortest route of the four.","Clive Street is just ahead on your way north.","Find 26 Clive Street, go up to level 2 and look for unit #02-014."]},
+{id:"jb",name:"Jalan Besar MRT",sub:"DT22",x:610,y:174,time:"≈ 7–8 min walk",dist:"≈ 550 m",from:"Jalan Besar MRT Station, Singapore",
+ d:"M610,174 L470,174 L470,205 L339,205 L339,183",
+ steps:["Exit Jalan Besar MRT and head west, towards Little India.","Follow the streets west, crossing over the Jalan Besar side streets as you go.","Turn into Clive Street when you reach it.","Find 26 Clive Street, go up to level 2 and look for unit #02-014."]}
+];
+var $=function(i){return document.getElementById(i)},NS="http://www.w3.org/2000/svg";
+// background streets
+[[0,60,700,60],[0,130,700,130],[0,200,700,215],[0,270,700,270],[0,340,700,340],[100,0,100,400],[200,0,200,400],[290,0,290,400],[400,0,400,400],[520,0,520,400],[620,0,620,400]].forEach(function(l){var e=document.createElementNS(NS,"line");e.setAttribute("class","gl");e.setAttribute("x1",l[0]);e.setAttribute("y1",l[1]);e.setAttribute("x2",l[2]);e.setAttribute("y2",l[3]);$("grid").appendChild(e)});
+// pins
+O.forEach(function(o){var g=document.createElementNS(NS,"g");g.setAttribute("data-id",o.id);
+g.innerHTML='<circle cx="'+o.x+'" cy="'+o.y+'" r="7" fill="var(--card)" stroke="var(--accent)" stroke-width="3"/><text class="lbl" x="'+(o.id==="jb"?o.x-12:o.x+12)+'" y="'+(o.y-4)+'" text-anchor="'+(o.id==="jb"?"end":"start")+'">'+o.name+'</text><text class="sub" x="'+(o.id==="jb"?o.x-12:o.x+12)+'" y="'+(o.y+10)+'" text-anchor="'+(o.id==="jb"?"end":"start")+'">'+o.sub+'</text>';
+$("pins").appendChild(g)});
+var route=$("route"),dot=$("dot"),raf=null,cur=null;
+function pick(id){
+ cur=O.filter(function(o){return o.id===id})[0];
+ document.querySelectorAll(".tab").forEach(function(t){t.setAttribute("aria-selected",t.dataset.id===id)});
+ route.setAttribute("d",cur.d);
+ $("meta").innerHTML='<div class="chip">From <b>'+cur.name+'</b></div><div class="chip"><b>'+cur.time+'</b></div><div class="chip">'+cur.dist+'</div>';
+ $("steps").innerHTML=cur.steps.map(function(s,i){return '<li class="step"><span class="n">'+(i+1)+'</span><span>'+s+'</span></li>'}).join("");
+ $("dir").href="https://www.google.com/maps/dir/?api=1&origin="+encodeURIComponent(cur.from)+"&destination="+encodeURIComponent(DEST)+"&travelmode=walking";
+ play();
+}
+function play(){
+ cancelAnimationFrame(raf);
+ var L=route.getTotalLength(),dur=4200,t0=null,steps=document.querySelectorAll(".step");
+ var reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+ steps.forEach(function(s){s.classList.remove("on")});
+ function frame(ts){
+  if(!t0)t0=ts;
+  var p=reduce?1:Math.min((ts-t0)/dur,1),e=p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2;
+  route.setAttribute("stroke-dashoffset",1-e);
+  var pt=route.getPointAtLength(L*e);dot.setAttribute("cx",pt.x);dot.setAttribute("cy",pt.y);
+  var k=Math.min(steps.length-1,Math.floor(e*steps.length*0.9999));
+  for(var i=0;i<steps.length;i++)if(i<=k)steps[i].classList.add("on");
+  if(p>=1){steps.forEach(function(s){s.classList.add("on")});return}
+  raf=requestAnimationFrame(frame);
+ }
+ raf=requestAnimationFrame(frame);
+}
+O.forEach(function(o){var b=document.createElement("button");b.className="tab";b.setAttribute("role","tab");b.dataset.id=o.id;b.textContent=o.name;b.onclick=function(){pick(o.id)};$("tabs").appendChild(b)});
+pick("tekka");
+</script>
+</body>
+</html>
